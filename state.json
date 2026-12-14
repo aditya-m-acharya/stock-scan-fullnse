@@ -1,21 +1,5 @@
 {
-  "week": "2026-W50",
-  "held": [
-    "CUPID",
-    "SHREEJISPG",
-    "SBC",
-    "LAURUSLABS",
-    "TFCILTD",
-    "KABRAEXTRU",
-    "GCSL"
-  ],
-  "stops": {
-    "CUPID": 420.23636280406606,
-    "SHREEJISPG": 893.0886507901279,
-    "SBC": 70.58408702503552,
-    "LAURUSLABS": 2526.45468971946,
-    "TFCILTD": 167.0172680941495,
-    "KABRAEXTRU": 748.4318209561435,
-    "GCSL": 847.3999772505326
-  }
+  "week": "2026-W51",
+  "held": [],
+  "stops": {}
 }
